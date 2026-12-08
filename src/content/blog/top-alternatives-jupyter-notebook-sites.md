@@ -20,6 +20,8 @@ Jupyter Notebook has been a staple for data scientists and developers for years,
 - **Pros**: Built on the same kernel, familiar interface, extensible
 - **Cons**: Can be resource-intensive, learning curve for new users
 
+![JupyterLab homepage showing the modular interface with file browser, terminal, and multiple notebook tabs](/article-media/jupyterlab-homepage.png)
+
 ## 2. JupyterLite
 
 **JupyterLite** brings Jupyter notebooks to the browser without needing a server. It's a pure client-side implementation.
@@ -28,6 +30,8 @@ Jupyter Notebook has been a staple for data scientists and developers for years,
 - **Best for**: Quick prototyping, education, sharing notebooks easily
 - **Pros**: Zero installation, instant setup, works anywhere JavaScript runs
 - **Cons**: Limited kernel options, performance constraints for heavy computations
+
+![JupyterLite homepage showing the browser-based notebook interface](/article-media/jupyterlite-homepage.png)
 
 ## 3. Google Colab
 
@@ -38,6 +42,8 @@ Jupyter Notebook has been a staple for data scientists and developers for years,
 - **Pros**: Free computing resources, no setup required, collaborative features
 - **Cons**: Limited session time, internet dependency, privacy concerns
 
+![Google Colab homepage showing the notebook interface with GPU runtime option](/article-media/google-colab-homepage.png)
+
 ## 4. Deepnote
 
 **Deepnote** is a collaborative data science notebook platform built for teams.
@@ -46,6 +52,8 @@ Jupyter Notebook has been a staple for data scientists and developers for years,
 - **Best for**: Team projects, reproducible research, shared notebooks
 - **Pros**: Smooth collaboration, modern interface, built-in version control
 - **Cons**: Paid plans for advanced features, internet required
+
+![Deepnote homepage showing the collaborative notebook interface](/article-media/deepnote-homepage.png)
 
 ## 5. Observable
 
@@ -56,6 +64,8 @@ Jupyter Notebook has been a staple for data scientists and developers for years,
 - **Pros**: Excellent for charts and dashboards, reactive updates, modern UI
 - **Cons**: Focused on JavaScript, not ideal for Python-heavy workflows
 
+![Observable homepage showing the reactive notebook with interactive visualizations](/article-media/observable-homepage.png)
+
 ## 6. RStudio (Posit)
 
 **RStudio** (now Posit) offers notebook-style interfaces for R and Python.
@@ -64,6 +74,8 @@ Jupyter Notebook has been a staple for data scientists and developers for years,
 - **Best for**: R users, data analysis, comprehensive statistical work
 - **Pros**: Excellent for R, comprehensive tooling, active development
 - **Cons**: Heavier installation, R-centric focus
+
+![RStudio (Posit) homepage showing the IDE with notebook support](/article-media/rstudio-posit-homepage.png)
 
 ## 7. Apache Zeppelin
 
@@ -74,6 +86,8 @@ Jupyter Notebook has been a staple for data scientists and developers for years,
 - **Pros**: Supports many languages, good for Hadoop/Spark ecosystems
 - **Cons**: Interface feels dated, setup can be complex
 
+![Apache Zeppelin homepage showing the multi-language notebook interface](/article-media/apache-zeppelin-homepage.png)
+
 ## 8. PyCharm Notebook
 
 **PyCharm** Professional includes built-in Jupyter Notebook support.
@@ -82,6 +96,8 @@ Jupyter Notebook has been a staple for data scientists and developers for years,
 - **Best for**: Developers who want IDE features alongside notebooks
 - **Pros**: Powerful debugging, integrated version control, seamless workflow
 - **Cons**: Paid software (Community edition lacks full notebook support)
+
+![PyCharm homepage showing the IDE with integrated Jupyter Notebook support](/article-media/pycharm-homepage.png)
 
 ## Choosing the Right Alternative
 

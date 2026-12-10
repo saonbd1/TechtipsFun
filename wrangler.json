@@ -1,5 +1,5 @@
 {
-  "name": "astro-blog-starter-template",
+  "name": "techtipsfun",
   "main": "worker/index.js",
   "compatibility_date": "2025-10-08",
   "compatibility_flags": ["nodejs_compat"],
